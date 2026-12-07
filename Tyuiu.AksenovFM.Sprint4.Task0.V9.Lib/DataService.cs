@@ -1,4 +1,4 @@
-﻿using tyuiu.cources.programming.interfaces.Sprint4;//
+﻿using tyuiu.cources.programming.interfaces.Sprint4;
 
 namespace Tyuiu.AksenovFM.Sprint4.Task0.V9.Lib
 {

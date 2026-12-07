@@ -1,4 +1,4 @@
-﻿using Tyuiu.AksenovFM.Sprint4.Task0.V9.Lib;//
+﻿using Tyuiu.AksenovFM.Sprint4.Task0.V9.Lib;
 
 namespace Tyuiu.AksenovFM.Sprint4.Task0.V9.Test
 {
